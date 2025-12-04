@@ -1,0 +1,14 @@
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ксад12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ксад12.AssemblyInfoInputs.cache
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ксад12.AssemblyInfo.cs
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ксад12.csproj.CoreCompileInputs.cache
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\bin\Debug\net8.0\ксад12.exe
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\bin\Debug\net8.0\ксад12.deps.json
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\bin\Debug\net8.0\ксад12.runtimeconfig.json
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\bin\Debug\net8.0\ксад12.dll
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\bin\Debug\net8.0\ксад12.pdb
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ксад12.dll
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\refint\ксад12.dll
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ксад12.pdb
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ксад12.genruntimeconfig.cache
+C:\Users\Администратоp\Desktop\masha\ксад12\ксад12\obj\Debug\net8.0\ref\ксад12.dll
